@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Role Configuration</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="card">
+        <h1 class="card-title">Role Configuration</h1>
+
+        <div class="section">
+            <h2 class="section-title">Global Permission</h2>
+            <div class="checkbox-grid">
+                <label class="checkbox-label"><input type="checkbox"> <span>MasterUser</span></label>
+                <label class="checkbox-label"><input type="checkbox" id="userCheckbox"> <span>User</span></label>
+                <label class="checkbox-label"><input type="checkbox"> <span>Login With Employee ID</span></label>
+                <label class="checkbox-label"><input type="checkbox"> <span>Department Approval</span></label>
+                <label class="checkbox-label"><input type="checkbox"> <span>Hold Salary</span></label>
+                <label class="checkbox-label"><input type="checkbox"> <span>Hold Payment</span></label>
+                <label class="checkbox-label"><input type="checkbox"> <span>Reseller</span></label>
+                <label class="checkbox-label"><input type="checkbox"> <span>is Cost Hide</span></label>
+                <label class="checkbox-label"><input type="checkbox"> <span>App User</span></label>
+            </div>
+        </div>
+
+        <div class="section" id="posSection" style="margin-bottom: 0; display: none;">
+            <h2 class="section-title">POS Permission</h2>
+
+            <div class="alert" id="auditAlert" style="display: none;">
+                <span class="alert-icon">⚠️</span> Note: Selecting Audit rules restricts POS operations.
+            </div>
+
+            <div class="checkbox-grid" id="posCheckboxesContainer">
+                <!-- Row 1 -->
+                <label class="checkbox-label"><input type="checkbox" id="posAdminCheckbox"> <span>POS
+                        Admin</span></label>
+                <label class="checkbox-label"><input type="checkbox" class="pos-child"> <span>Special
+                        Discount</span></label>
+                <label class="checkbox-label"><input type="checkbox" class="pos-child"> <span>Item Delete</span></label>
+                <label class="checkbox-label"><input type="checkbox" class="pos-child"> <span>is Item Row
+                        Edit</span></label>
+                <label class="checkbox-label"><input type="checkbox" class="pos-child"> <span>is Invoice
+                        Edit</span></label>
+                <label class="checkbox-label"><input type="checkbox" class="pos-child"> <span>is Re-Print</span></label>
+
+                <!-- Row 2 -->
+                <label class="checkbox-label"><input type="checkbox" class="pos-child"> <span>is Recall</span></label>
+                <label class="checkbox-label"><input type="checkbox" class="pos-child"> <span>is Hold</span></label>
+                <label class="checkbox-label"><input type="checkbox" class="pos-child"> <span>is Return</span></label>
+                <label class="checkbox-label"><input type="checkbox" class="pos-child"> <span>Exchange</span></label>
+                <label class="checkbox-label"><input type="checkbox" class="pos-child"> <span>is Service</span></label>
+                <label class="checkbox-label"><input type="checkbox" id="hideStockCheckbox"> <span>Hide Stock In
+                        Sales</span></label>
+
+            </div>
+        </div>
+
+        <div class="section" id="auditSection" style="margin-top: 32px; margin-bottom: 0;">
+            <div class="checkbox-grid">
+                <!-- Row 3 Equivalent -->
+                <label class="checkbox-label"><input type="checkbox" class="audit-checkbox"> <span>is
+                        Audit</span></label>
+                <div class="desktop-spacer"></div>
+                <label class="checkbox-label"><input type="checkbox" class="audit-checkbox"> <span>is Audit
+                        Edit</span></label>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
